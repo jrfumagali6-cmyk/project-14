@@ -21,4 +21,4 @@ Regarding the threshold, I considered 90%, 92.5%, 95%, 97.5%, and 99% as possibl
 
 Therefore, an interactive, data-driven EVT framework for identifying, modeling, validating, and quantifying extreme losses in Brazilian fuel prices.
 
-
+<img src="images14/projeto 14 parte 1.png" width="700">
